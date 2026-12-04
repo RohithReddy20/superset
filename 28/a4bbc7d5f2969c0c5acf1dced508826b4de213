@@ -1,0 +1,19 @@
+packages/host-service/src/runtime/teardown/teardown.ts
+  s_9048ee1b611f42::t_870099b1747602 17,20-28,107-111,114,134,153,167,212-226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "28a4bbc7d5f2969c0c5acf1dced508826b4de213",
+  "prompts": {},
+  "sessions": {
+    "s_9048ee1b611f42": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74d9eff8-e54f-4522-829f-8db8904a2375",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohith <rohithreddyrohi18@gmail.com>"
+    }
+  }
+}
