@@ -1,5 +1,6 @@
 packages/agent-setup/templates/artifact-guard.template.sh
   s_5392f5e68932c4::t_9ffb3ec8403d16 17
+  s_9048ee1b611f42::t_450da5c5021e65 15-16
 packages/agent-setup/src/agent-wrappers-claude-codex-opencode.ts
   s_5392f5e68932c4::t_787ffad04c0746 16,25,79,112,119-129,157,159-161,169-174
 packages/agent-setup/src/agent-setup.test.ts
@@ -23,6 +24,9 @@ packages/agent-setup/src/managed-skills.ts
   s_5392f5e68932c4::t_50ae2f7d58edc5 116-126
 packages/agent-setup/src/artifact-guard-hook.test.ts
   s_5392f5e68932c4::t_4bec697748210c 2,10,29-30,52,56,154-160,162-177
+  s_9048ee1b611f42::t_450da5c5021e65 161
+apps/desktop/src/renderer/routes/_authenticated/_dashboard/utils/pageAgentPrompt/pageAgentPrompt.ts
+  s_9048ee1b611f42::t_c40a90f473a948 7
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -37,6 +41,14 @@ packages/agent-setup/src/artifact-guard-hook.test.ts
         "model": "claude-opus-5-5"
       },
       "human_author": null
+    },
+    "s_9048ee1b611f42": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74d9eff8-e54f-4522-829f-8db8904a2375",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohith <rohithreddyrohi18@gmail.com>"
     }
   }
 }
