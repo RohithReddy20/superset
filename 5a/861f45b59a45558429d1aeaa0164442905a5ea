@@ -1,0 +1,19 @@
+plugins/superset/skills/page/SKILL.md
+  s_9048ee1b611f42::t_0c16df0a6eeb26 56-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5a861f45b59a45558429d1aeaa0164442905a5ea",
+  "prompts": {},
+  "sessions": {
+    "s_9048ee1b611f42": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74d9eff8-e54f-4522-829f-8db8904a2375",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohith <rohithreddyrohi18@gmail.com>"
+    }
+  }
+}
