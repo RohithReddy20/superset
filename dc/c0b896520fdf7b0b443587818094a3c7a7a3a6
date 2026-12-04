@@ -1,0 +1,24 @@
+apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/components/ChangesControl/components/ShipControl/ShipControl.tsx
+  s_9048ee1b611f42::t_ee2e56bcd12b18 11,20,79,85
+apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/hooks/useOpenPrHotkey/useOpenPrHotkey.ts
+  s_9048ee1b611f42::t_ee2e56bcd12b18 6
+apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/components/WorkspaceActivityMenu/WorkspaceActivityMenu.tsx
+  s_9048ee1b611f42::t_459fe688d397c2 586
+  s_9048ee1b611f42::t_b671c612e5aa42 61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dcc0b896520fdf7b0b443587818094a3c7a7a3a6",
+  "prompts": {},
+  "sessions": {
+    "s_9048ee1b611f42": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74d9eff8-e54f-4522-829f-8db8904a2375",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohith <rohithreddyrohi18@gmail.com>"
+    }
+  }
+}
