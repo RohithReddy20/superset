@@ -1,0 +1,26 @@
+apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/hooks/useCopyPathHotkey/useCopyPathHotkey.ts
+  s_9048ee1b611f42::t_304805deff4206 2-3
+apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/page.tsx
+  s_9048ee1b611f42::t_353cf893931dd8 628-633
+  s_9048ee1b611f42::t_9d70dad68c0e72 81
+  s_9048ee1b611f42::t_5c58ab95394cd3 73
+apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/components/WorkspaceActivityMenu/WorkspaceActivityMenu.tsx
+  s_9048ee1b611f42::t_9d2f9eff886baa 50
+  s_9048ee1b611f42::t_ec76f62ff54776 580-598
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9e4e63deda8199a51c8a251389655c48e4a378f6",
+  "prompts": {},
+  "sessions": {
+    "s_9048ee1b611f42": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74d9eff8-e54f-4522-829f-8db8904a2375",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohith <rohithreddyrohi18@gmail.com>"
+    }
+  }
+}
