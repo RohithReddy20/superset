@@ -1,0 +1,19 @@
+packages/host-service/drizzle/0040_host_terminal_theme.sql
+  s_9048ee1b611f42::t_7374942ca2e6ae 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "50167a4278ff43d70a657aeef6e31de4d763b9fa",
+  "prompts": {},
+  "sessions": {
+    "s_9048ee1b611f42": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74d9eff8-e54f-4522-829f-8db8904a2375",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohith <rohithreddyrohi18@gmail.com>"
+    }
+  }
+}
