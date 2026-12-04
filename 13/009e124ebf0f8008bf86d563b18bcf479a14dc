@@ -1,0 +1,17 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "13009e124ebf0f8008bf86d563b18bcf479a14dc",
+  "prompts": {},
+  "sessions": {
+    "s_9320bf4524f514": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "845d3a58-b9aa-43f8-b453-5a80c1683e3e",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "“Rohith <rohithreddyrohi18@gmail.com>"
+    }
+  }
+}

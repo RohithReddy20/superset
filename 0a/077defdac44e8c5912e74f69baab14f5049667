@@ -1,0 +1,22 @@
+apps/desktop/src/shared/workspace-run-definition.ts
+  s_9320bf4524f514::t_77a9a02bf2e081 1,20,28,33-46,87-114
+apps/desktop/src/shared/workspace-run-definition.test.ts
+  s_9320bf4524f514::t_2704842b226af7 2-5,90,105,113-115,117-181
+  s_9320bf4524f514::t_7b1f633f104968 91-104,106-112,116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0a077defdac44e8c5912e74f69baab14f5049667",
+  "prompts": {},
+  "sessions": {
+    "s_9320bf4524f514": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "845d3a58-b9aa-43f8-b453-5a80c1683e3e",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "“Rohith <rohithreddyrohi18@gmail.com>"
+    }
+  }
+}
