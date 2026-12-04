@@ -1,3 +1,5 @@
+apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/hooks/useWorkspaceRun/useWorkspaceRun.ts
+  s_9048ee1b611f42::t_ea788fb8b86cd8 336-350,354-361
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -5,6 +7,14 @@
   "base_commit_sha": "13009e124ebf0f8008bf86d563b18bcf479a14dc",
   "prompts": {},
   "sessions": {
+    "s_9048ee1b611f42": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74d9eff8-e54f-4522-829f-8db8904a2375",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohith <rohithreddyrohi18@gmail.com>"
+    },
     "s_9320bf4524f514": {
       "agent_id": {
         "tool": "claude",
