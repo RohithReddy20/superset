@@ -1,0 +1,27 @@
+packages/host-service/src/terminal/terminal.seq-catchup.node-test.ts
+  s_95ff0d99aeb886::t_6d81bad89a2232 285-289,295-300,1252-1284
+  s_95ff0d99aeb886::t_0d0124a72c4559 1285-1294
+packages/host-service/src/terminal/terminal.ts
+  s_95ff0d99aeb886::t_6d81bad89a2232 3747-3749
+  s_95ff0d99aeb886::t_9dce610e58dd07 721,1813-1817,1856-1875,3746,3762-3766,3773-3777,4028,4064-4065
+packages/cli/src/commands/terminals/attach/command.ts
+  s_95ff0d99aeb886::t_4310241e6018aa 2,109-114
+packages/cli/src/lib/terminal-attach.ts
+  s_95ff0d99aeb886::t_e07af01ea230f5 41,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b4a9d793a48a38b0dc8bad154f9fd5eeadd5bbf8",
+  "prompts": {},
+  "sessions": {
+    "s_95ff0d99aeb886": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a269ec-fcdb-74e0-a884-def1ca89bae1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Rohith <rohithreddyrohi18@gmail.com>"
+    }
+  }
+}
